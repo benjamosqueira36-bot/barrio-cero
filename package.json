@@ -1,6 +1,6 @@
 {
   "name": "barrio-cero",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "description": "Barrio Cero: survival de zombies en primera persona (proyecto personal)",
   "dependencies": {
